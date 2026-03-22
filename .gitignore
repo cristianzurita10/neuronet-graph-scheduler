@@ -1,0 +1,6 @@
+temp_dataset.txt
+temp_upload.gz
+build/
+*.pyd
+__pycache__/
+*.pyc
